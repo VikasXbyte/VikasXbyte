@@ -96,6 +96,29 @@ Hello! I'm **Vikas**, a B.Tech first-year student with a strong interest in tech
 > "The journey of a thousand miles begins with a single step. Keep coding, keep learning!"
 
 ---
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rachit200728&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rachit200728&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=rachit200728&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rachit200728/rachit200728/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+
+</div>
 
 ## 🤝 Connect With Me
 
