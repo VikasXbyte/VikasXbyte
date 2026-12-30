@@ -1,124 +1,146 @@
 
-<!-- ======================================= -->
-<!--              VIKAS PROFILE              -->
-<!-- ======================================= -->
+<!--
+  GITHUB PROFILE README
+  NAME: Vikas Gangwar
+  USERNAME: VikasXbyte
+  THEME: Cyberpunk Blue & Purple
+-->
 
-<h1 align="center">👋 Hey, I'm Vikas</h1>
+<div align="center">
 
-<h3 align="center">
-  🎓 B.Tech First Year Student | 💻 Aspiring Software Developer
-</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00D4FF&height=220&section=header&text=VIKAS%20GANGWAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20Tech%20Enthusiast&descSize=16&descAlignY=60"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+%26+Building+Every+Day;Exploring+Web+Development;Java+Programming+Enthusiast;Future+Software+Developer" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=B.Tech+First+Year+Student+🎓;Aspiring+Software+Developer+💻;Java+%7C+JavaScript+Developer;Frontend+Development+Enthusiast;Learning+%7C+Building+%7C+Growing+🚀" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=150&section=header" width="100%" />
-</p>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=VikasXbyte&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge"/>
+
+<a href="https://github.com/VikasXbyte?tab=followers">
+<img src="https://img.shields.io/github/followers/VikasXbyte?label=Followers&style=for-the-badge&color=00D4FF&logo=github"/>
+</a>
+
+</div>
+
+---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Vikas**, a B.Tech first-year student with a strong interest in technology, programming and software development.
+<img align="right" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- 🎓 Currently pursuing Bachelor of Technology (B.Tech).
-- 🌱 Learning HTML, CSS, JavaScript and Java.
-- 💡 Interested in Web Development and Problem Solving.
-- 🛠️ Exploring Git, GitHub and Developer Tools.
-- 📚 Improving my programming and logical thinking skills.
-- 🎯 My goal is to become a skilled Software Engineer.
-- ⚡ Motto: Learn something new every day!
+Hey! I'm **Vikas Gangwar**, a passionate B.Tech first-year student who loves exploring the world of programming and technology.
 
----
+- 🎓 B.Tech First Year Student
+- 💻 Aspiring Software Developer
+- 🌐 Interested in Web Development
+- ☕ Learning Java & JavaScript
+- 🎨 Building websites with HTML & CSS
+- 🛠️ Using Git, GitHub & VS Code
+- 🚀 Exploring new technologies
+- 🎯 Working towards becoming a Software Engineer
 
-## 💻 My Tech Stack
+<br clear="right"/>
 
-### 🌐 Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
-### ☕ Programming
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java" />
-</p>
-
-### ⚙️ Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+> "Dream big, code hard, stay consistent. Your future is built one line at a time."
 
 ---
 
-## 📚 What I'm Learning
+## ⚡ My Tech Arsenal
 
-| Technology | Learning Focus |
-|---|---|
-| HTML | Web Page Structure |
-| CSS | Styling & Responsive Design |
-| JavaScript | Programming & Interactivity |
-| Java | OOP & Problem Solving |
-| Git | Version Control |
-| GitHub | Code Hosting & Collaboration |
+### 💻 Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,java&theme=dark"/>
+</p>
+
+### 🛠️ Tools & Technologies
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+</p>
 
 ---
 
-## 🎯 My Learning Roadmap
+## 📊 GitHub Analytics
 
-- [x] Start Programming Journey
-- [x] Learn HTML Fundamentals
-- [x] Learn CSS Fundamentals
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VikasXbyte&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8A2BE2&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VikasXbyte&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=VikasXbyte&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=00D4FF&currStreakLabel=00D4FF"/>
+
+</div>
+
+---
+
+## 🎯 My Coding Journey
+
+```text
+HTML & CSS          ██████████ Learning & Practicing
+JavaScript          ███████░░░ Growing
+Java                ███████░░░ Growing
+Git & GitHub        ████████░░ Practicing
+Web Development     ██████░░░░ Exploring
+```
+
+### 🚀 Current Goals
+
+- [x] Learn HTML & CSS
+- [x] Learn Java basics
+- [x] Learn JavaScript basics
+- [x] Understand Git & GitHub
 - [ ] Master JavaScript
-- [ ] Improve Java Programming
-- [ ] Learn Object-Oriented Programming
 - [ ] Learn Data Structures & Algorithms
-- [ ] Build Real-World Projects
+- [ ] Build amazing web projects
+- [ ] Learn React.js
 - [ ] Explore Backend Development
 
 ---
 
+## 🐍 Watch My Contributions
 
 <div align="center">
 
----
-
-## 🏆 My Developer Mindset
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Consistency-Every%20Day-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Learning-Always-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Passion-Coding-orange?style=for-the-badge" />
-</p>
-
-> "The journey of a thousand miles begins with a single step. Keep coding, keep learning!"
-
-
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/rachit200728/rachit200728/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+<img src="https://raw.githubusercontent.com/VikasXbyte/VikasXbyte/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
 
-## 🤝 Connect With Me
+---
 
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/VikasXbyte">
+<img src="https://img.shields.io/badge/GitHub-VikasXbyte-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/vikas-gangwar-883b0a428/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-<h3 align="center">💙 Thanks for visiting my profile!</h3>
+## 💜 Developer Mindset
 
-<h4 align="center">⭐ Keep Learning | Keep Building | Keep Growing 🚀</h4>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
-</p>
+### "First, solve the problem. Then, write the code."
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=Stay+Curious+%F0%9F%94%8E;Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Never+Stop+Growing+%F0%9F%92%9C"/>
+
+<br/>
+
+**Thanks for visiting my GitHub profile!**
+
+⭐ Feel free to explore my repositories and connect with me.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:4B0082,100:090979&height=130&section=footer"/>
+
+</div>
